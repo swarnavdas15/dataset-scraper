@@ -1,0 +1,8 @@
+2026-03-21 13:31:27,859 - main_pipeline - INFO - === Panoptics Dataset Scraper Pipeline START ===
+2026-03-21 13:33:28,054 - main_pipeline - ERROR - youtube scraper crashed: name 'Config' is not defined
+2026-03-21 13:33:28,062 - main_pipeline - INFO - Processing 117 raw images
+2026-03-21 13:36:29,566 - main_pipeline - INFO - Check output/final/, reports/, and logs.
+2026-03-21 13:48:18,537 - main_pipeline - INFO - === Panoptics Dataset Scraper Pipeline START ===
+2026-03-21 13:49:10,714 - main_pipeline - ERROR - youtube scraper crashed: name 'logger' is not defined
+2026-03-21 13:49:10,719 - main_pipeline - INFO - Processing 134 raw images
+2026-03-21 13:49:42,838 - main_pipeline - INFO - Check output/final/, reports/, and logs.

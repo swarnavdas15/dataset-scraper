@@ -1,0 +1,16 @@
+{
+    "timestamp": "2026-03-21T13:49:10.715289",
+    "total_scraped": 26,
+    "per_source": {
+        "google": 9,
+        "bing": 17,
+        "youtube": 0
+    },
+    "queries": [
+        "people shopping clothes mall",
+        "person wearing t shirt street",
+        "retail clothing store cctv",
+        "trial room clothing store",
+        "shopping mall walking people"
+    ]
+}

@@ -1,0 +1,34 @@
+2026-03-21 13:36:28,004 - clip_filter - INFO - CLIP: kept 29, removed 88
+2026-03-21 13:36:28,874 - quality_filter - INFO - Quality: kept 29, removed 0
+2026-03-21 13:36:28,977 - duplicate_remover - ERROR - Dedup error C:\Users\hp\Downloads\dataset_engine\output\raw\000006.jpg: name 'imagehash' is not defined
+2026-03-21 13:36:28,983 - duplicate_remover - ERROR - Dedup error C:\Users\hp\Downloads\dataset_engine\output\raw\000009.jpg: name 'imagehash' is not defined
+2026-03-21 13:36:28,997 - duplicate_remover - ERROR - Dedup error C:\Users\hp\Downloads\dataset_engine\output\raw\000013.jpg: name 'imagehash' is not defined
+2026-03-21 13:36:29,025 - duplicate_remover - ERROR - Dedup error C:\Users\hp\Downloads\dataset_engine\output\raw\000019.jpg: name 'imagehash' is not defined
+2026-03-21 13:36:29,061 - duplicate_remover - ERROR - Dedup error C:\Users\hp\Downloads\dataset_engine\output\raw\000022.jpg: name 'imagehash' is not defined
+2026-03-21 13:36:29,074 - duplicate_remover - ERROR - Dedup error C:\Users\hp\Downloads\dataset_engine\output\raw\000027.jpg: name 'imagehash' is not defined
+2026-03-21 13:36:29,085 - duplicate_remover - ERROR - Dedup error C:\Users\hp\Downloads\dataset_engine\output\raw\000028.jpg: name 'imagehash' is not defined
+2026-03-21 13:36:29,092 - duplicate_remover - ERROR - Dedup error C:\Users\hp\Downloads\dataset_engine\output\raw\000030.jpg: name 'imagehash' is not defined
+2026-03-21 13:36:29,104 - duplicate_remover - ERROR - Dedup error C:\Users\hp\Downloads\dataset_engine\output\raw\000032.jpg: name 'imagehash' is not defined
+2026-03-21 13:36:29,153 - duplicate_remover - ERROR - Dedup error C:\Users\hp\Downloads\dataset_engine\output\raw\000033.jpg: name 'imagehash' is not defined
+2026-03-21 13:36:29,177 - duplicate_remover - ERROR - Dedup error C:\Users\hp\Downloads\dataset_engine\output\raw\000034.jpg: name 'imagehash' is not defined
+2026-03-21 13:36:29,212 - duplicate_remover - ERROR - Dedup error C:\Users\hp\Downloads\dataset_engine\output\raw\000039.jpg: name 'imagehash' is not defined
+2026-03-21 13:36:29,230 - duplicate_remover - ERROR - Dedup error C:\Users\hp\Downloads\dataset_engine\output\raw\000040.jpg: name 'imagehash' is not defined
+2026-03-21 13:36:29,255 - duplicate_remover - ERROR - Dedup error C:\Users\hp\Downloads\dataset_engine\output\raw\000043.jpg: name 'imagehash' is not defined
+2026-03-21 13:36:29,264 - duplicate_remover - ERROR - Dedup error C:\Users\hp\Downloads\dataset_engine\output\raw\000044.jpg: name 'imagehash' is not defined
+2026-03-21 13:36:29,276 - duplicate_remover - ERROR - Dedup error C:\Users\hp\Downloads\dataset_engine\output\raw\000045.jpg: name 'imagehash' is not defined
+2026-03-21 13:36:29,301 - duplicate_remover - ERROR - Dedup error C:\Users\hp\Downloads\dataset_engine\output\raw\000048.jpg: name 'imagehash' is not defined
+2026-03-21 13:36:29,313 - duplicate_remover - ERROR - Dedup error C:\Users\hp\Downloads\dataset_engine\output\raw\000054.jpg: name 'imagehash' is not defined
+2026-03-21 13:36:29,336 - duplicate_remover - ERROR - Dedup error C:\Users\hp\Downloads\dataset_engine\output\raw\000058.jpg: name 'imagehash' is not defined
+2026-03-21 13:36:29,350 - duplicate_remover - ERROR - Dedup error C:\Users\hp\Downloads\dataset_engine\output\raw\000060.jpg: name 'imagehash' is not defined
+2026-03-21 13:36:29,367 - duplicate_remover - ERROR - Dedup error C:\Users\hp\Downloads\dataset_engine\output\raw\000062.jpg: name 'imagehash' is not defined
+2026-03-21 13:36:29,404 - duplicate_remover - ERROR - Dedup error C:\Users\hp\Downloads\dataset_engine\output\raw\000063.jpg: name 'imagehash' is not defined
+2026-03-21 13:36:29,414 - duplicate_remover - ERROR - Dedup error C:\Users\hp\Downloads\dataset_engine\output\raw\000064.jpg: name 'imagehash' is not defined
+2026-03-21 13:36:29,430 - duplicate_remover - ERROR - Dedup error C:\Users\hp\Downloads\dataset_engine\output\raw\000066.jpg: name 'imagehash' is not defined
+2026-03-21 13:36:29,481 - duplicate_remover - ERROR - Dedup error C:\Users\hp\Downloads\dataset_engine\output\raw\000069.jpg: name 'imagehash' is not defined
+2026-03-21 13:36:29,516 - duplicate_remover - ERROR - Dedup error C:\Users\hp\Downloads\dataset_engine\output\raw\000071.jpg: name 'imagehash' is not defined
+2026-03-21 13:36:29,530 - duplicate_remover - ERROR - Dedup error C:\Users\hp\Downloads\dataset_engine\output\raw\000084.jpg: name 'imagehash' is not defined
+2026-03-21 13:36:29,537 - duplicate_remover - ERROR - Dedup error C:\Users\hp\Downloads\dataset_engine\output\raw\000086.jpg: name 'imagehash' is not defined
+2026-03-21 13:36:29,538 - duplicate_remover - INFO - Dedup: kept 1, removed 28
+2026-03-21 13:49:39,496 - clip_filter - INFO - CLIP: kept 63, removed 71
+2026-03-21 13:49:41,961 - quality_filter - INFO - Quality: kept 60, removed 3
+2026-03-21 13:49:42,762 - duplicate_remover - INFO - Dedup: kept 57, removed 3
